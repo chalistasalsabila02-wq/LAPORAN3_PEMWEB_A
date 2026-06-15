@@ -1,0 +1,105 @@
+/* Chalista Nabil Salsabila - 202432111 */
+
+/* Hero Section (Profil) - Menggunakan Flexbox agar foto di kiri, teks di kanan */
+.hero-box {
+    background-color: var(--warna-gelap);
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 35px 40px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center; /* Sejajar di tengah */
+    gap: 30px; /* Jarak antara foto dan teks */
+}
+
+/* Foto Profil / Inisial */
+.hero-box .foto-bulat {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid #14b898; /* Border hijau terang */
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.hero-teks h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.hero-teks .nim-prodi {
+    font-size: 12px;
+    color: #8da4be; /* Warna biru pudar */
+    margin-bottom: 15px;
+}
+
+.hero-teks .bio-singkat {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+}
+
+/* Judul Elemen Kartu (Kecil, abu-abu, kapital) */
+.judul-bagian {
+    font-size: 11px;
+    color: #95a5a6;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+/* Desain Komponen Skill Persis Gambar */
+.box-skill {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.badge-skill {
+    padding: 6px 16px;
+    border-radius: 20px; /* Melengkung sempurna / pill shape */
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Variasi Warna Tag Skill Sesuai Gambar */
+.html-css { background-color: #d4f3e6; color: #128c6e; }
+.javascript { background-color: #e2dcf2; color: #5a4b81; }
+.office { background-color: #fcf1c8; color: #a58918; }
+.canva { background-color: #f2f4f6; color: #7f8c8d; }
+.lainnya { background-color: #f2f4f6; color: #7f8c8d; }
+
+/* Harapan - Custom Bullet Dot & Garis Bawah */
+.list-harapan {
+    list-style: none; /* Hilangkan peluru bawaan */
+}
+
+.list-harapan li {
+    position: relative;
+    padding-left: 18px;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #f0f0f0; /* Garis pembatas tipis */
+    font-size: 13px;
+    color: #555555;
+}
+
+/* Menghilangkan garis di item paling bawah */
+.list-harapan li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Membuat custom dot warna hijau */
+.list-harapan li::before {
+    content: "•";
+    color: var(--warna-utama);
+    font-size: 24px;
+    position: absolute;
+    left: 0;
+    top: -8px; /* Penyesuaian tinggi dot */
+}

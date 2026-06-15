@@ -1,0 +1,169 @@
+/* Chalista Nabil Salsabila - 202432111 */
+
+/* Banner welcome hijau muda */
+.alert-welcome {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Modifikasi kartu agar header birunya bisa menempel rapi di atas */
+.card.p-0 {
+    padding: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Header warna gelap persis gambar */
+.card-header-dark {
+    background-color: #0b1120;
+    color: #ffffff;
+    padding: 25px 30px;
+}
+
+.card-header-dark h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.card-header-dark p {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.card-body-calc {
+    padding: 25px 30px;
+}
+
+/* Layout Bobot & Garis Pemisah */
+.box-bobot {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.item-bobot {
+    flex: 1;
+}
+
+.item-bobot.middle {
+    border-left: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+}
+
+.item-bobot span {
+    font-size: 10px;
+    color: #94a3b8;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.item-bobot p {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--warna-utama);
+    margin-top: 2px;
+}
+
+.garis-pembatas {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin-bottom: 25px;
+}
+
+/* Form Input Sesuai Gambar */
+.input-grup {
+    margin-bottom: 20px;
+}
+
+.input-grup label {
+    display: block;
+    font-size: 12px;
+    color: #475569;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-grup input {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #f8fafc; /* Latar abu-abu sangat muda */
+    border: 1px solid #f1f5f9;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #334155;
+    transition: 0.3s;
+}
+
+.input-grup input:focus {
+    outline: none;
+    border-color: var(--warna-utama);
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(18, 156, 128, 0.1);
+}
+
+/* Tombol Hitung */
+.btn-hitung {
+    width: 100%;
+    background-color: var(--warna-utama);
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-hitung:hover {
+    background-color: #0f856d;
+}
+
+/* Kotak Pesan Validasi Error */
+.alert-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+/* Tampilan Hasil Output */
+.box-hasil {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.box-hasil h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.box-hasil .nilai-angka {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+/* Warna Latar Belakang Hasil Grade Kelulusan */
+.grade-A { background-color: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+.grade-B { background-color: #e0f2fe; color: #075985; border: 1px solid #bae6fd; }
+.grade-C { background-color: #fef08a; color: #854d0e; border: 1px solid #fde047; }
+.grade-D { background-color: #ffedd5; color: #9a3412; border: 1px solid #fed7aa; }
+.grade-E { background-color: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+
+.sembunyi {
+    display: none !important;
+}

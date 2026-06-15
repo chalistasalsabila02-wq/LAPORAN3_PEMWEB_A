@@ -1,0 +1,83 @@
+/* Chalista Nabil Salsabila - 202432111 */
+
+:root {
+    --warna-utama: #129c80; /* Hijau toska persis gambar */
+    --warna-gelap: #1e3a5f; /* Biru dongker untuk card profil */
+    --warna-terang: #f0f4f8; /* Biru sangat muda untuk background luar */
+    --warna-tulisan: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Pastikan font modern */
+}
+
+body {
+    background-color: var(--warna-terang);
+    color: var(--warna-tulisan);
+    padding-top: 80px; 
+}
+
+/* Navigasi Bar Sesuai Gambar */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--warna-utama);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+}
+
+nav .brand {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+nav .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav .nav-links a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+/* Pembeda Visual Halaman Aktif */
+nav .nav-links a.active {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Container & Kartu (Card) */
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 25px 30px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+@media (max-width: 500px) {
+    body { padding-top: 120px; }
+    nav { flex-direction: column; gap: 10px; padding: 15px; }
+    nav .nav-links { gap: 10px; }
+}
